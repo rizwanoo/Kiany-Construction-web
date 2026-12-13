@@ -1,0 +1,6 @@
+{
+  "name": "Kiany Construction — Orange County Remodeling & Handyman",
+  "description": "Residential remodeling and dependable handyman services serving Orange County, California. Bring your next home improvement project to life with Kiany Construction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
